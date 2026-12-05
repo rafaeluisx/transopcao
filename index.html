@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10243d" />
+    <meta
+      name="description"
+      content="Trans-opção: transporte rodoviário de cargas com atendimento em Mogi das Cruzes, SP. Fale com nossa equipe e solicite uma cotação."
+    />
+    <title>Trans-opção | Transporte rodoviário de cargas</title>
+    <link rel="icon" type="image/png" href="logo.png" />
+    <script>
+      try {
+        if (localStorage.getItem("transopcao-theme") === "dark") {
+          document.documentElement.dataset.theme = "dark";
+        }
+      } catch {}
+    </script>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="header-inner page-width">
+        <a class="brand" href="#inicio" aria-label="Trans-opção — página inicial">
+          <span class="brand-symbol" aria-hidden="true"><img src="logo.png" alt="" /></span>
+          <span class="brand-copy">
+            <span class="brand-name">Trans<span>-opção</span></span>
+            <span class="brand-caption">Transporte de cargas</span>
+          </span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Navegação principal">
+          <a href="#empresa">A empresa</a>
+          <a href="#solucoes">Soluções</a>
+          <a href="#contato">Contato</a>
+          <button class="theme-toggle" type="button" aria-label="Ativar tema escuro" aria-pressed="false" title="Ativar tema escuro">
+            <svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.7 8.7 0 1 0 20.2 15.1Z"/></svg>
+            <svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+            <span class="theme-toggle-label">Escuro</span>
+          </button>
+          <a class="nav-cta" href="https://wa.me/5511996073168" target="_blank" rel="noreferrer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.6 8.6 0 0 1-12.7 7.5L3 20.5l1.3-4.6A8.6 8.6 0 1 1 20.5 11.8Z"/><path d="M8.1 7.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4 0 .5l-.5.7c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.3.6-.2l1.7.8c.3.1.4.3.4.5 0 .4-.2 1.2-.7 1.6-.5.5-1.2.7-2 .5-1.1-.3-2.4-.9-3.7-2.1-1.4-1.3-2.3-2.8-2.6-3.9-.3-.8.1-1.5.5-1.8Z"/></svg>
+            Fale com a gente
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero page-width" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> TRANSPORTE RODOVIÁRIO DE CARGAS</p>
+          <h1 id="hero-title">Sua carga no caminho <span>certo.</span></h1>
+          <p class="hero-description">
+            A Trans-opção conecta sua empresa ao que vem pela frente. Conte com nosso atendimento para conversar sobre sua necessidade de transporte.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://wa.me/5511996073168" target="_blank" rel="noreferrer">
+              Solicite uma cotação
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" /></svg>
+            </a>
+            <a class="text-link" href="#empresa">Conheça a empresa <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-location">
+            <span class="location-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M19 10.2c0 5-7 10.3-7 10.3S5 15.2 5 10.2a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg>
+            </span>
+            <span><strong>Em Mogi das Cruzes, SP</strong><small>Prontos para conversar sobre sua carga</small></span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Ilustração de um caminhão em rota de entrega" role="img">
+          <div class="visual-glow"></div>
+          <div class="visual-topline"><span class="live-dot"></span> ROTAS QUE MOVEM NEGÓCIOS</div>
+          <svg class="route-illustration" viewBox="0 0 640 470" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <linearGradient id="truckBody" x1="184" y1="241" x2="492" y2="352" gradientUnits="userSpaceOnUse"><stop stop-color="#2E83ED"/><stop offset="1" stop-color="#1D62CA"/></linearGradient>
+              <linearGradient id="cab" x1="430" y1="275" x2="530" y2="356" gradientUnits="userSpaceOnUse"><stop stop-color="#53C6E1"/><stop offset="1" stop-color="#31AFCF"/></linearGradient>
+              <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.5" fill="#9CB5D0" fill-opacity=".32"/></pattern>
+              <filter id="shadow" x="130" y="200" width="440" height="230" filterUnits="userSpaceOnUse"><feDropShadow dx="0" dy="17" stdDeviation="15" flood-color="#16365D" flood-opacity=".16"/></filter>
+            </defs>
+            <circle cx="342" cy="233" r="182" fill="#E2F3FA"/>
+            <circle cx="342" cy="233" r="157" fill="url(#dots)"/>
+            <path d="M81 353C169 339 204 295 280 304c86 10 102-42 157-68 36-17 73-19 125-7" stroke="#A9DCE9" stroke-width="3" stroke-linecap="round" stroke-dasharray="5 10"/>
+            <path d="M95 376h478" stroke="#DFE9F2" stroke-width="2" stroke-linecap="round"/>
+            <g filter="url(#shadow)">
+              <path d="M172 233c0-8 6-14 14-14h245c8 0 14 6 14 14v112H172V233Z" fill="url(#truckBody)"/>
+              <path d="M195 246h114v81H195v-81Z" fill="#FFFFFF" fill-opacity=".13"/>
+              <path d="M215 246h4v81h-4zM282 246h4v81h-4z" fill="#fff" fill-opacity=".16"/>
+              <path d="M445 267c0-7 6-13 13-13h30c7 0 13 4 17 10l26 42c2 3 3 7 3 11v28H445v-78Z" fill="url(#cab)"/>
+              <path d="M463 267h22c3 0 6 2 8 5l16 27h-46v-32Z" fill="#EAF9FC"/>
+              <path d="M509 301h21l8 14v5h-29v-19Z" fill="#BDECF5"/>
+              <path d="M170 337h365v13c0 5-4 9-9 9H180c-6 0-10-4-10-10v-12Z" fill="#153858"/>
+              <path d="M174 343h272" stroke="#54C5E0" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="237" cy="360" r="26" fill="#152B45"/><circle cx="237" cy="360" r="12" fill="#DCE8F0"/><circle cx="237" cy="360" r="5" fill="#93A7BA"/>
+              <circle cx="478" cy="360" r="26" fill="#152B45"/><circle cx="478" cy="360" r="12" fill="#DCE8F0"/><circle cx="478" cy="360" r="5" fill="#93A7BA"/>
+              <path d="M536 320h7v13h-7z" rx="2" fill="#F8C363"/>
+            </g>
+            <g>
+              <circle cx="133" cy="201" r="24" fill="#FFFFFF"/>
+              <path d="M133 185c-8 0-14 6-14 14 0 11 14 22 14 22s14-11 14-22c0-8-6-14-14-14Z" fill="#39B8D6"/>
+              <circle cx="133" cy="199" r="4" fill="#FFFFFF"/>
+            </g>
+            <g>
+              <circle cx="555" cy="174" r="23" fill="#FFFFFF"/>
+              <path d="M555 159c-7 0-13 6-13 13 0 10 13 21 13 21s13-11 13-21c0-7-6-13-13-13Z" fill="#246BCE"/>
+              <circle cx="555" cy="172" r="4" fill="#FFFFFF"/>
+            </g>
+            <path d="M322 117c30-16 65-19 99-10" stroke="#44B9D5" stroke-width="3" stroke-linecap="round"/>
+            <path d="m413 99 12 8-13 7" stroke="#44B9D5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div class="route-card route-card-left"><span class="route-card-icon cyan-icon" aria-hidden="true">↗</span><span><small>ORIGEM</small><strong>Mogi das Cruzes</strong></span></div>
+          <div class="route-card route-card-right"><span class="route-card-icon blue-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span><span><small>PRÓXIMO PASSO</small><strong>Fale com a equipe</strong></span></div>
+          <div class="visual-caption"><span class="caption-line"></span> Cada caminho começa com uma conversa.</div>
+        </div>
+      </section>
+
+      <section class="trust-band" aria-label="Informações da Trans-opção">
+        <div class="page-width trust-inner">
+          <div class="trust-item"><span class="trust-number">01</span><span><strong>Transporte rodoviário</strong><small>Atendimento para cargas</small></span></div>
+          <span class="trust-divider" aria-hidden="true"></span>
+          <div class="trust-item"><span class="trust-number">02</span><span><strong>Contato direto</strong><small>Converse com nossa equipe</small></span></div>
+          <span class="trust-divider" aria-hidden="true"></span>
+          <div class="trust-item"><span class="trust-number">03</span><span><strong>Base em Mogi das Cruzes</strong><small>Vila Mogilar, São Paulo</small></span></div>
+        </div>
+      </section>
+
+      <section class="about-section section-space" id="empresa" aria-labelledby="about-title">
+        <div class="page-width about-grid">
+          <div class="about-visual">
+            <div class="about-logo-card">
+              <img src="logo.png" alt="Logo da Trans-opção" loading="lazy" />
+            </div>
+            <div class="about-stamp"><span class="stamp-mark">T</span><span><strong>TRANS-OPÇÃO LTDA</strong><small>Mogi das Cruzes · SP</small></span></div>
+            <span class="about-orbit orbit-one" aria-hidden="true"></span><span class="about-orbit orbit-two" aria-hidden="true"></span>
+          </div>
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> QUEM SOMOS</p>
+            <h2 id="about-title">Uma escolha que coloca sua carga <span>em movimento.</span></h2>
+            <p class="section-intro">A Trans-opção é uma transportadora de cargas rodoviárias localizada em Mogi das Cruzes, no bairro Vila Mogilar. Nosso time está à disposição para entender sua demanda e orientar o próximo passo.</p>
+            <div class="about-detail">
+              <span class="detail-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 10.2c0 5-7 10.3-7 10.3S5 15.2 5 10.2a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg></span>
+              <span><small>ONDE ESTAMOS</small><strong>R. Casarejos, 271 — box 120</strong><span>Vila Mogilar · Mogi das Cruzes — SP</span></span>
+            </div>
+            <a class="text-link blue-link" href="#contato">Veja nossos canais de contato <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="solutions-section section-space" id="solucoes" aria-labelledby="solutions-title">
+        <div class="page-width">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> COMO PODEMOS AJUDAR</p>
+              <h2 id="solutions-title">Um caminho simples para <span>sua necessidade.</span></h2>
+            </div>
+            <p>Conte para nós sobre sua carga. Nossa equipe conversa com você para encontrar a melhor forma de seguir.</p>
+          </div>
+          <div class="solution-cards">
+            <article class="solution-card">
+              <span class="card-index">01 / TRANSPORTE</span>
+              <span class="solution-icon icon-truck" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M3.5 8.5h16v14h-16zM19.5 13h5l4 4v5h-9z"/><circle cx="9" cy="24" r="3"/><circle cx="24" cy="24" r="3"/><path d="M22 14v4h6"/></svg></span>
+              <h3>Cargas rodoviárias</h3>
+              <p>Converse com a Trans-opção sobre sua necessidade de transporte por via rodoviária.</p>
+              <a href="https://wa.me/5511996073168" target="_blank" rel="noreferrer" aria-label="Conversar sobre transporte rodoviário pelo WhatsApp">Conversar sobre transporte <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="solution-card">
+              <span class="card-index">02 / COTAÇÃO</span>
+              <span class="solution-icon icon-quote" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M6 5.5h20v21H6zM11 11h10M11 16h10M11 21h5"/><path d="m21 22 2 2 4-5"/></svg></span>
+              <h3>Pedido de cotação</h3>
+              <p>Compartilhe origem, destino e detalhes da carga para iniciar seu atendimento.</p>
+              <a href="https://wa.me/5511996073168" target="_blank" rel="noreferrer" aria-label="Solicitar cotação pelo WhatsApp">Solicitar uma cotação <span aria-hidden="true">→</span></a>
+            </article>
+            <article class="solution-card">
+              <span class="card-index">03 / ATENDIMENTO</span>
+              <span class="solution-icon icon-chat" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M26 15.5a10 10 0 0 1-14.8 8.7L5 26l1.9-5.6A10 10 0 1 1 26 15.5Z"/><path d="M11 15.5h.1M16 15.5h.1M21 15.5h.1" stroke-width="3"/></svg></span>
+              <h3>Atendimento próximo</h3>
+              <p>Fale com nossa equipe por WhatsApp, telefone ou e-mail. Estamos à disposição.</p>
+              <a href="#contato">Encontre nossos contatos <span aria-hidden="true">→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="conversation-section" aria-labelledby="conversation-title">
+        <div class="page-width conversation-inner">
+          <div class="conversation-mark" aria-hidden="true"><svg viewBox="0 0 56 56"><path d="M28 5C15.3 5 5 15.1 5 27.5c0 4.4 1.3 8.5 3.6 12L5 51l12-3.3c3.4 1.8 7.1 2.8 11 2.8 12.7 0 23-10.1 23-22.5S40.7 5 28 5Z"/><path d="M19.2 16.9c-.5-1.1-1.1-1.1-1.6-1.1h-1.3c-.5 0-1.3.2-2 1-.7.8-2.6 2.6-2.6 6.4s2.7 7.5 3.1 8c.4.5 5.2 8.3 12.8 11.3 6.3 2.5 7.6 2 9 1.9 1.4-.1 4.5-1.8 5.2-3.6.7-1.7.7-3.2.5-3.5-.2-.3-.7-.5-1.5-.9-.8-.4-4.5-2.2-5.2-2.4-.7-.3-1.2-.4-1.7.4-.5.8-2 2.4-2.5 2.9-.5.5-.9.6-1.7.2-.8-.4-3.3-1.2-6.3-3.8-2.3-2-3.9-4.5-4.4-5.3-.5-.8 0-1.2.4-1.6.4-.4.8-.9 1.2-1.4.4-.5.5-.8.8-1.3.3-.5.1-1-.1-1.4-.2-.4-1.7-4.1-2.4-5.6Z"/></svg></div>
+          <div class="conversation-copy"><p class="eyebrow eyebrow-light">FALE COM A TRANS-OPÇÃO</p><h2 id="conversation-title">Sua próxima carga começa com <span>uma conversa.</span></h2><p>Conte o que você precisa. Nossa equipe está pronta para atender você.</p></div>
+          <a class="button button-light" href="https://wa.me/5511996073168" target="_blank" rel="noreferrer">Chamar no WhatsApp <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11M10 5l5 5-5 5" /></svg></a>
+          <span class="conversation-decoration" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="contact-section section-space" id="contato" aria-labelledby="contact-title">
+        <div class="page-width contact-grid">
+          <div class="contact-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> FALE CONOSCO</p>
+            <h2 id="contact-title">Estamos a um <span>olá</span> de distância.</h2>
+            <p class="section-intro">Entre em contato para tirar dúvidas ou falar sobre uma cotação. Vai ser um prazer conversar com você.</p>
+            <div class="contact-list">
+              <a class="contact-row" href="https://wa.me/5511996073168" target="_blank" rel="noreferrer">
+                <span class="contact-icon whatsapp-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.5 11.8a8.6 8.6 0 0 1-12.7 7.5L3 20.5l1.3-4.6A8.6 8.6 0 1 1 20.5 11.8Z"/><path d="M8.1 7.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.8 1.8c.1.2.1.4 0 .5l-.5.7c-.2.2-.2.4 0 .6.5.8 1.2 1.5 2 1.9.2.1.4.1.6-.1l.7-.8c.2-.2.4-.3.6-.2l1.7.8c.3.1.4.3.4.5 0 .4-.2 1.2-.7 1.6-.5.5-1.2.7-2 .5-1.1-.3-2.4-.9-3.7-2.1-1.4-1.3-2.3-2.8-2.6-3.9-.3-.8.1-1.5.5-1.8Z"/></svg></span>
+                <span><small>WHATSAPP</small><strong>(11) 99607-3168</strong></span><span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-row" href="mailto:sac@transopcao.com.br">
+                <span class="contact-icon email-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+                <span><small>E-MAIL</small><strong>sac@transopcao.com.br</strong></span><span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-row" href="https://www.instagram.com/transopcao/" target="_blank" rel="noreferrer">
+                <span class="contact-icon instagram-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01" stroke-width="3"/></svg></span>
+                <span><small>INSTAGRAM</small><strong>@transopcao</strong></span><span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="map-card">
+            <div class="map-heading"><span class="map-pin" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M19 10.2c0 5-7 10.3-7 10.3S5 15.2 5 10.2a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg></span><span><small>VENHA NOS VISITAR</small><strong>Mogi das Cruzes, SP</strong></span><a class="map-heading-link" href="https://www.google.com/maps/place/Trans-Op%C3%A7%C3%A3o/data=!4m2!3m1!1s0x0:0x6eafe2891a2091a6?sa=X&amp;ved=1t:2428&amp;ictx=111" target="_blank" rel="noreferrer">Ficha no Google <span aria-hidden="true">↗</span></a></div>
+            <iframe title="Mapa da Trans-opção em Mogi das Cruzes" src="https://www.google.com/maps?cid=7975842543573176742&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            <div class="map-address"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10.2c0 5-7 10.3-7 10.3S5 15.2 5 10.2a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></svg><span>R. Casarejos, 271 — box 120, Vila Mogilar<br />Mogi das Cruzes — SP, 08773-300</span></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="page-width footer-main">
+        <a class="brand footer-brand" href="#inicio" aria-label="Trans-opção — voltar ao início">
+          <span class="brand-symbol" aria-hidden="true"><img src="logo.png" alt="" /></span>
+          <span class="brand-copy"><span class="brand-name">Trans<span>-opção</span></span><span class="brand-caption">Transporte de cargas</span></span>
+        </a>
+        <p>Movendo cargas. Aproximando caminhos.</p>
+        <a class="footer-top" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a>
+      </div>
+      <div class="footer-bottom page-width"><span>© <span id="year">2026</span> TRANS-OPCAO LTDA. Todos os direitos reservados.</span><span>CNPJ 04.387.483/0001-80</span></div>
+    </footer>
+  </body>
+</html>
